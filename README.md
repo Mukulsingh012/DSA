@@ -17,6 +17,7 @@ Leetcode  Problem solution
 | [0916-word-subsets](https://github.com/Mukulsingh012/DSA/tree/master/0916-word-subsets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mukulsingh012/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukulsingh012/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mukulsingh012/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mukulsingh012/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Mukulsingh012/DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1652-defuse-the-bomb](https://github.com/Mukulsingh012/DSA/tree/master/1652-defuse-the-bomb) |
@@ -55,6 +56,7 @@ Leetcode  Problem solution
 | [0594-longest-harmonious-subsequence](https://github.com/Mukulsingh012/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0916-word-subsets](https://github.com/Mukulsingh012/DSA/tree/master/0916-word-subsets) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mukulsingh012/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1370-increasing-decreasing-string](https://github.com/Mukulsingh012/DSA/tree/master/1370-increasing-decreasing-string) |
 | [1410-html-entity-parser](https://github.com/Mukulsingh012/DSA/tree/master/1410-html-entity-parser) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Mukulsingh012/DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
@@ -294,6 +296,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukulsingh012/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Mukulsingh012/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
