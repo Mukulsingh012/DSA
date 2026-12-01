@@ -206,6 +206,7 @@ Leetcode  Problem solution
 | [0069-sqrtx](https://github.com/Mukulsingh012/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mukulsingh012/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0367-valid-perfect-square](https://github.com/Mukulsingh012/DSA/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/Mukulsingh012/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/Mukulsingh012/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/Mukulsingh012/DSA/tree/master/0704-binary-search) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mukulsingh012/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -307,4 +308,8 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mukulsingh012/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Mukulsingh012/DSA/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
