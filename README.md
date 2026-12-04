@@ -102,6 +102,7 @@ Leetcode  Problem solution
 | [2942-find-words-containing-character](https://github.com/Mukulsingh012/DSA/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/Mukulsingh012/DSA/tree/master/3019-number-of-changing-keys) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mukulsingh012/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mukulsingh012/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -201,6 +202,7 @@ Leetcode  Problem solution
 | [0633-sum-of-square-numbers](https://github.com/Mukulsingh012/DSA/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mukulsingh012/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Mukulsingh012/DSA/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mukulsingh012/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
