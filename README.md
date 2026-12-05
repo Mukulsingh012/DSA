@@ -34,6 +34,7 @@ Leetcode  Problem solution
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mukulsingh012/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mukulsingh012/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2942-find-words-containing-character](https://github.com/Mukulsingh012/DSA/tree/master/2942-find-words-containing-character) |
+| [2963-count-the-number-of-good-partitions](https://github.com/Mukulsingh012/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Mukulsingh012/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3024-type-of-triangle](https://github.com/Mukulsingh012/DSA/tree/master/3024-type-of-triangle) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Mukulsingh012/DSA/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
@@ -72,6 +73,7 @@ Leetcode  Problem solution
 | [2363-merge-similar-items](https://github.com/Mukulsingh012/DSA/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/Mukulsingh012/DSA/tree/master/2418-sort-the-people) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mukulsingh012/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2963-count-the-number-of-good-partitions](https://github.com/Mukulsingh012/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Mukulsingh012/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 ## String
@@ -189,6 +191,7 @@ Leetcode  Problem solution
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mukulsingh012/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Mukulsingh012/DSA/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Mukulsingh012/DSA/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [2963-count-the-number-of-good-partitions](https://github.com/Mukulsingh012/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 | [3024-type-of-triangle](https://github.com/Mukulsingh012/DSA/tree/master/3024-type-of-triangle) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Mukulsingh012/DSA/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3360-stone-removal-game](https://github.com/Mukulsingh012/DSA/tree/master/3360-stone-removal-game) |
@@ -319,4 +322,8 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Mukulsingh012/DSA/tree/master/0374-guess-number-higher-or-lower) |
+## Combinatorics
+|  |
+| ------- |
+| [2963-count-the-number-of-good-partitions](https://github.com/Mukulsingh012/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 <!---LeetCode Topics End-->
