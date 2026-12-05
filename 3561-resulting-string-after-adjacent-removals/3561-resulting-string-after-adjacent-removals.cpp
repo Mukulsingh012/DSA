@@ -1,0 +1,24 @@
+class Solution {
+public:
+    string resultingString(string s) {
+        
+        stack<char> st;
+
+        for(int i = 0; i < s.size(); i++){
+
+            if(!st.empty() && ((st.top() - 'a' + 1) % 26 + 'a' == s[i] || (st.top() - 'a' - 1 + 26) % 26 + 'a' == s[i])){
+                st.pop();
+            }
+            else{
+                st.push(s[i]);
+            }
+        }
+        string ans = "";
+        while(!st.empty()){
+            ans += st.top();
+            st.pop();
+        }
+        reverse(ans.begin(), ans.end());
+        return ans;
+    }
+};
