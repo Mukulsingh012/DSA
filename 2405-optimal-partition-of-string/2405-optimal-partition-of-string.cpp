@@ -1,0 +1,20 @@
+class Solution {
+public:
+    int partitionString(string s) {
+        
+        int count = 1;
+        unordered_set<int> st;
+
+        for(int i = 0; i < s.size(); i++){
+
+            if(st.find(s[i]) != st.end()){
+                count++;
+                st.clear();
+            }
+
+            st.insert(s[i]);
+        }
+
+        return count;
+    }
+};
