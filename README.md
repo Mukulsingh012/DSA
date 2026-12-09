@@ -17,6 +17,7 @@ Leetcode  Problem solution
 | [0704-binary-search](https://github.com/Mukulsingh012/DSA/tree/master/0704-binary-search) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0916-word-subsets](https://github.com/Mukulsingh012/DSA/tree/master/0916-word-subsets) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Mukulsingh012/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mukulsingh012/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukulsingh012/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Mukulsingh012/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -63,6 +64,7 @@ Leetcode  Problem solution
 | [0791-custom-sort-string](https://github.com/Mukulsingh012/DSA/tree/master/0791-custom-sort-string) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0916-word-subsets](https://github.com/Mukulsingh012/DSA/tree/master/0916-word-subsets) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Mukulsingh012/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1357-apply-discount-every-n-orders](https://github.com/Mukulsingh012/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1370-increasing-decreasing-string](https://github.com/Mukulsingh012/DSA/tree/master/1370-increasing-decreasing-string) |
 | [1410-html-entity-parser](https://github.com/Mukulsingh012/DSA/tree/master/1410-html-entity-parser) |
@@ -143,6 +145,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Mukulsingh012/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Mukulsingh012/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Mukulsingh012/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mukulsingh012/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Mukulsingh012/DSA/tree/master/2350-shortest-impossible-sequence-of-rolls) |
