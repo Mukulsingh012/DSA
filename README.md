@@ -29,6 +29,7 @@ Leetcode  Problem solution
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mukulsingh012/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/Mukulsingh012/DSA/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Mukulsingh012/DSA/tree/master/2350-shortest-impossible-sequence-of-rolls) |
 | [2363-merge-similar-items](https://github.com/Mukulsingh012/DSA/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/Mukulsingh012/DSA/tree/master/2418-sort-the-people) |
@@ -76,6 +77,7 @@ Leetcode  Problem solution
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Mukulsingh012/DSA/tree/master/2350-shortest-impossible-sequence-of-rolls) |
 | [2363-merge-similar-items](https://github.com/Mukulsingh012/DSA/tree/master/2363-merge-similar-items) |
 | [2405-optimal-partition-of-string](https://github.com/Mukulsingh012/DSA/tree/master/2405-optimal-partition-of-string) |
@@ -111,6 +113,7 @@ Leetcode  Problem solution
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mukulsingh012/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mukulsingh012/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mukulsingh012/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2405-optimal-partition-of-string](https://github.com/Mukulsingh012/DSA/tree/master/2405-optimal-partition-of-string) |
 | [2418-sort-the-people](https://github.com/Mukulsingh012/DSA/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/Mukulsingh012/DSA/tree/master/2942-find-words-containing-character) |
@@ -349,4 +352,8 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Mukulsingh012/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
