@@ -29,6 +29,7 @@ Leetcode  Problem solution
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mukulsingh012/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/Mukulsingh012/DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Mukulsingh012/DSA/tree/master/2350-shortest-impossible-sequence-of-rolls) |
 | [2363-merge-similar-items](https://github.com/Mukulsingh012/DSA/tree/master/2363-merge-similar-items) |
@@ -77,6 +78,7 @@ Leetcode  Problem solution
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Mukulsingh012/DSA/tree/master/2350-shortest-impossible-sequence-of-rolls) |
 | [2363-merge-similar-items](https://github.com/Mukulsingh012/DSA/tree/master/2363-merge-similar-items) |
@@ -325,6 +327,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mukulsingh012/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Mukulsingh012/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mukulsingh012/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
