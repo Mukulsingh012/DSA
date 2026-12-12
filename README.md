@@ -89,6 +89,7 @@ Leetcode  Problem solution
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mukulsingh012/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2963-count-the-number-of-good-partitions](https://github.com/Mukulsingh012/DSA/tree/master/2963-count-the-number-of-good-partitions) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Mukulsingh012/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
+| [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 ## String
 |  |
@@ -121,6 +122,7 @@ Leetcode  Problem solution
 | [2418-sort-the-people](https://github.com/Mukulsingh012/DSA/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/Mukulsingh012/DSA/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/Mukulsingh012/DSA/tree/master/3019-number-of-changing-keys) |
+| [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mukulsingh012/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mukulsingh012/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mukulsingh012/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -177,6 +179,7 @@ Leetcode  Problem solution
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 ## Backtracking
 |  |
 | ------- |
