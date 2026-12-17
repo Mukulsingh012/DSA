@@ -19,6 +19,7 @@ Leetcode  Problem solution
 | [0643-maximum-average-subarray-i](https://github.com/Mukulsingh012/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Mukulsingh012/DSA/tree/master/0704-binary-search) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
+| [0896-monotonic-array](https://github.com/Mukulsingh012/DSA/tree/master/0896-monotonic-array) |
 | [0916-word-subsets](https://github.com/Mukulsingh012/DSA/tree/master/0916-word-subsets) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Mukulsingh012/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mukulsingh012/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
