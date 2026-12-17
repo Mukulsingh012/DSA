@@ -12,6 +12,7 @@ Leetcode  Problem solution
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mukulsingh012/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mukulsingh012/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Mukulsingh012/DSA/tree/master/0275-h-index-ii) |
+| [0413-arithmetic-slices](https://github.com/Mukulsingh012/DSA/tree/master/0413-arithmetic-slices) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mukulsingh012/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0575-distribute-candies](https://github.com/Mukulsingh012/DSA/tree/master/0575-distribute-candies) |
 | [0594-longest-harmonious-subsequence](https://github.com/Mukulsingh012/DSA/tree/master/0594-longest-harmonious-subsequence) |
@@ -266,6 +267,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Mukulsingh012/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0413-arithmetic-slices](https://github.com/Mukulsingh012/DSA/tree/master/0413-arithmetic-slices) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Mukulsingh012/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Mukulsingh012/DSA/tree/master/0567-permutation-in-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/Mukulsingh012/DSA/tree/master/0594-longest-harmonious-subsequence) |
@@ -334,6 +336,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Mukulsingh012/DSA/tree/master/0070-climbing-stairs) |
+| [0413-arithmetic-slices](https://github.com/Mukulsingh012/DSA/tree/master/0413-arithmetic-slices) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Mukulsingh012/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mukulsingh012/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/Mukulsingh012/DSA/tree/master/3693-climbing-stairs-ii) |
