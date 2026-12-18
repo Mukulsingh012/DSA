@@ -201,6 +201,7 @@ Leetcode  Problem solution
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Mukulsingh012/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -323,6 +324,7 @@ Leetcode  Problem solution
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -393,9 +395,11 @@ Leetcode  Problem solution
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mukulsingh012/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mukulsingh012/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
+| [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 <!---LeetCode Topics End-->
