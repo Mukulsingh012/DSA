@@ -32,6 +32,7 @@ Leetcode  Problem solution
 | [1817-finding-the-users-active-minutes](https://github.com/Mukulsingh012/DSA/tree/master/1817-finding-the-users-active-minutes) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mukulsingh012/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mukulsingh012/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mukulsingh012/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/Mukulsingh012/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -159,6 +160,7 @@ Leetcode  Problem solution
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Mukulsingh012/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Mukulsingh012/DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mukulsingh012/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mukulsingh012/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
@@ -402,4 +404,8 @@ Leetcode  Problem solution
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mukulsingh012/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Mukulsingh012/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
