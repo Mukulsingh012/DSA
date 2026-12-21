@@ -10,6 +10,7 @@ Leetcode  Problem solution
 | [0046-permutations](https://github.com/Mukulsingh012/DSA/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Mukulsingh012/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mukulsingh012/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0118-pascals-triangle](https://github.com/Mukulsingh012/DSA/tree/master/0118-pascals-triangle) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mukulsingh012/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Mukulsingh012/DSA/tree/master/0275-h-index-ii) |
 | [0413-arithmetic-slices](https://github.com/Mukulsingh012/DSA/tree/master/0413-arithmetic-slices) |
@@ -343,6 +344,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Mukulsingh012/DSA/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/Mukulsingh012/DSA/tree/master/0118-pascals-triangle) |
 | [0413-arithmetic-slices](https://github.com/Mukulsingh012/DSA/tree/master/0413-arithmetic-slices) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Mukulsingh012/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mukulsingh012/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
