@@ -102,6 +102,7 @@ Leetcode  Problem solution
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Mukulsingh012/DSA/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -135,6 +136,7 @@ Leetcode  Problem solution
 | [2942-find-words-containing-character](https://github.com/Mukulsingh012/DSA/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/Mukulsingh012/DSA/tree/master/3019-number-of-changing-keys) |
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mukulsingh012/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mukulsingh012/DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mukulsingh012/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -154,6 +156,7 @@ Leetcode  Problem solution
 | [2418-sort-the-people](https://github.com/Mukulsingh012/DSA/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mukulsingh012/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3024-type-of-triangle](https://github.com/Mukulsingh012/DSA/tree/master/3024-type-of-triangle) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mukulsingh012/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mukulsingh012/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
@@ -173,6 +176,7 @@ Leetcode  Problem solution
 | [2350-shortest-impossible-sequence-of-rolls](https://github.com/Mukulsingh012/DSA/tree/master/2350-shortest-impossible-sequence-of-rolls) |
 | [2405-optimal-partition-of-string](https://github.com/Mukulsingh012/DSA/tree/master/2405-optimal-partition-of-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mukulsingh012/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Mukulsingh012/DSA/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mukulsingh012/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mukulsingh012/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -193,6 +197,7 @@ Leetcode  Problem solution
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
