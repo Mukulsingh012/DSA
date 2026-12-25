@@ -210,6 +210,7 @@ Leetcode  Problem solution
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Mukulsingh012/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Heap (Priority Queue)
@@ -236,6 +237,7 @@ Leetcode  Problem solution
 | [0367-valid-perfect-square](https://github.com/Mukulsingh012/DSA/tree/master/0367-valid-perfect-square) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mukulsingh012/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/Mukulsingh012/DSA/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mukulsingh012/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Mukulsingh012/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukulsingh012/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -313,6 +315,7 @@ Leetcode  Problem solution
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Mukulsingh012/DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1486-xor-operation-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Mukulsingh012/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -336,6 +339,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Union-Find
