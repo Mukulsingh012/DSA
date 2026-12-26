@@ -215,6 +215,7 @@ Leetcode  Problem solution
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Mukulsingh012/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -345,16 +346,19 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Newton's Method
 |  |
