@@ -65,6 +65,7 @@ Leetcode  Problem solution
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mukulsingh012/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mukulsingh012/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mukulsingh012/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Mukulsingh012/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mukulsingh012/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -106,6 +107,7 @@ Leetcode  Problem solution
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Mukulsingh012/DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -163,6 +165,7 @@ Leetcode  Problem solution
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mukulsingh012/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mukulsingh012/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Mukulsingh012/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -378,6 +381,7 @@ Leetcode  Problem solution
 | [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Mukulsingh012/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mukulsingh012/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Mukulsingh012/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
