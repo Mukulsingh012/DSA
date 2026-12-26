@@ -213,6 +213,7 @@ Leetcode  Problem solution
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Mukulsingh012/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
@@ -337,6 +338,7 @@ Leetcode  Problem solution
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Mukulsingh012/DSA/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 ## Polygons
 |  |
@@ -345,6 +347,7 @@ Leetcode  Problem solution
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
@@ -358,6 +361,7 @@ Leetcode  Problem solution
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Newton's Method
@@ -439,4 +443,8 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Mukulsingh012/DSA/tree/master/0319-bulb-switcher) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
