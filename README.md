@@ -23,6 +23,7 @@ Leetcode  Problem solution
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0896-monotonic-array](https://github.com/Mukulsingh012/DSA/tree/master/0896-monotonic-array) |
 | [0916-word-subsets](https://github.com/Mukulsingh012/DSA/tree/master/0916-word-subsets) |
+| [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Mukulsingh012/DSA/tree/master/1109-corporate-flight-bookings) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Mukulsingh012/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mukulsingh012/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -155,6 +156,7 @@ Leetcode  Problem solution
 | [0594-longest-harmonious-subsequence](https://github.com/Mukulsingh012/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0791-custom-sort-string](https://github.com/Mukulsingh012/DSA/tree/master/0791-custom-sort-string) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
+| [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mukulsingh012/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Mukulsingh012/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Mukulsingh012/DSA/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -226,6 +228,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Mukulsingh012/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -311,6 +314,7 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Mukulsingh012/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Mukulsingh012/DSA/tree/master/1109-corporate-flight-bookings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukulsingh012/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/Mukulsingh012/DSA/tree/master/2256-minimum-average-difference) |
@@ -390,6 +394,7 @@ Leetcode  Problem solution
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mukulsingh012/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Mukulsingh012/DSA/tree/master/3360-stone-removal-game) |
