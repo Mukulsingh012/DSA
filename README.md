@@ -117,6 +117,7 @@ Leetcode  Problem solution
 | [0049-group-anagrams](https://github.com/Mukulsingh012/DSA/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/Mukulsingh012/DSA/tree/master/0205-isomorphic-strings) |
 | [0301-remove-invalid-parentheses](https://github.com/Mukulsingh012/DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0412-fizz-buzz](https://github.com/Mukulsingh012/DSA/tree/master/0412-fizz-buzz) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Mukulsingh012/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Mukulsingh012/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Mukulsingh012/DSA/tree/master/0567-permutation-in-string) |
@@ -252,6 +253,7 @@ Leetcode  Problem solution
 | [0070-climbing-stairs](https://github.com/Mukulsingh012/DSA/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/Mukulsingh012/DSA/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Mukulsingh012/DSA/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/Mukulsingh012/DSA/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mukulsingh012/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0633-sum-of-square-numbers](https://github.com/Mukulsingh012/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
@@ -406,6 +408,7 @@ Leetcode  Problem solution
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Mukulsingh012/DSA/tree/master/0412-fizz-buzz) |
 | [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mukulsingh012/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
