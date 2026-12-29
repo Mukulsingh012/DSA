@@ -26,6 +26,7 @@ Leetcode  Problem solution
 | [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/Mukulsingh012/DSA/tree/master/1109-corporate-flight-bookings) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Mukulsingh012/DSA/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mukulsingh012/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mukulsingh012/DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mukulsingh012/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Mukulsingh012/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -158,6 +159,7 @@ Leetcode  Problem solution
 | [0791-custom-sort-string](https://github.com/Mukulsingh012/DSA/tree/master/0791-custom-sort-string) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Mukulsingh012/DSA/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mukulsingh012/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mukulsingh012/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Mukulsingh012/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Mukulsingh012/DSA/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -230,6 +232,7 @@ Leetcode  Problem solution
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Mukulsingh012/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1094-car-pooling](https://github.com/Mukulsingh012/DSA/tree/master/1094-car-pooling) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mukulsingh012/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -289,6 +292,7 @@ Leetcode  Problem solution
 | [0374-guess-number-higher-or-lower](https://github.com/Mukulsingh012/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/Mukulsingh012/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/Mukulsingh012/DSA/tree/master/0704-binary-search) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mukulsingh012/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mukulsingh012/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Mukulsingh012/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mukulsingh012/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -463,4 +467,8 @@ Leetcode  Problem solution
 | ------- |
 | [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Mukulsingh012/DSA/tree/master/0210-course-schedule-ii) |
+## Matrix
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mukulsingh012/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 <!---LeetCode Topics End-->
