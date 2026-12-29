@@ -380,6 +380,7 @@ Leetcode  Problem solution
 | [0207-course-schedule](https://github.com/Mukulsingh012/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Mukulsingh012/DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/Mukulsingh012/DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Newton's Method
 |  |
