@@ -35,6 +35,7 @@ Leetcode  Problem solution
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Mukulsingh012/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Mukulsingh012/DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1652-defuse-the-bomb](https://github.com/Mukulsingh012/DSA/tree/master/1652-defuse-the-bomb) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Mukulsingh012/DSA/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1817-finding-the-users-active-minutes](https://github.com/Mukulsingh012/DSA/tree/master/1817-finding-the-users-active-minutes) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mukulsingh012/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -94,6 +95,7 @@ Leetcode  Problem solution
 | [1496-path-crossing](https://github.com/Mukulsingh012/DSA/tree/master/1496-path-crossing) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/Mukulsingh012/DSA/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Mukulsingh012/DSA/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Mukulsingh012/DSA/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1817-finding-the-users-active-minutes](https://github.com/Mukulsingh012/DSA/tree/master/1817-finding-the-users-active-minutes) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -375,6 +377,7 @@ Leetcode  Problem solution
 | [0547-number-of-provinces](https://github.com/Mukulsingh012/DSA/tree/master/0547-number-of-provinces) |
 | [0672-bulb-switcher-ii](https://github.com/Mukulsingh012/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/Mukulsingh012/DSA/tree/master/0841-keys-and-rooms) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Mukulsingh012/DSA/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/Mukulsingh012/DSA/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Union-Find
