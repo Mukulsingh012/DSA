@@ -71,6 +71,7 @@ Leetcode  Problem solution
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mukulsingh012/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Mukulsingh012/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mukulsingh012/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Mukulsingh012/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mukulsingh012/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
@@ -394,6 +395,7 @@ Leetcode  Problem solution
 | [0841-keys-and-rooms](https://github.com/Mukulsingh012/DSA/tree/master/0841-keys-and-rooms) |
 | [1791-find-center-of-star-graph](https://github.com/Mukulsingh012/DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Mukulsingh012/DSA/tree/master/1971-find-if-path-exists-in-graph) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Mukulsingh012/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Newton's Method
 |  |
 | ------- |
@@ -485,4 +487,5 @@ Leetcode  Problem solution
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Mukulsingh012/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/Mukulsingh012/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
