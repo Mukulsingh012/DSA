@@ -37,6 +37,7 @@ Leetcode  Problem solution
 | [1652-defuse-the-bomb](https://github.com/Mukulsingh012/DSA/tree/master/1652-defuse-the-bomb) |
 | [1817-finding-the-users-active-minutes](https://github.com/Mukulsingh012/DSA/tree/master/1817-finding-the-users-active-minutes) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Mukulsingh012/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mukulsingh012/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mukulsingh012/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
@@ -96,6 +97,7 @@ Leetcode  Problem solution
 | [1817-finding-the-users-active-minutes](https://github.com/Mukulsingh012/DSA/tree/master/1817-finding-the-users-active-minutes) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Mukulsingh012/DSA/tree/master/2301-match-substring-after-replacement) |
@@ -136,6 +138,7 @@ Leetcode  Problem solution
 | [1844-replace-all-digits-with-characters](https://github.com/Mukulsingh012/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mukulsingh012/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mukulsingh012/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Mukulsingh012/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -209,6 +212,7 @@ Leetcode  Problem solution
 | [1370-increasing-decreasing-string](https://github.com/Mukulsingh012/DSA/tree/master/1370-increasing-decreasing-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Mukulsingh012/DSA/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Mukulsingh012/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Mukulsingh012/DSA/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [3137-minimum-number-of-operations-to-make-word-k-periodic](https://github.com/Mukulsingh012/DSA/tree/master/3137-minimum-number-of-operations-to-make-word-k-periodic) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mukulsingh012/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
