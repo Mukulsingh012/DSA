@@ -308,6 +308,7 @@ Leetcode  Problem solution
 | [0069-sqrtx](https://github.com/Mukulsingh012/DSA/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/Mukulsingh012/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/Mukulsingh012/DSA/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/Mukulsingh012/DSA/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Mukulsingh012/DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Mukulsingh012/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/Mukulsingh012/DSA/tree/master/0633-sum-of-square-numbers) |
@@ -452,6 +453,7 @@ Leetcode  Problem solution
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Mukulsingh012/DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Mukulsingh012/DSA/tree/master/0374-guess-number-higher-or-lower) |
 ## Combinatorics
 |  |
